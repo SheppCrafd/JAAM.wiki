@@ -20,7 +20,7 @@ Just Another Actions Mix (JAAM) is a Fabric-based modpack for Minecraft 1.21.1 d
 
 ## Found a Bug?
 
-### Please report issues on the Issues tab with:
+### Please report issues on the [Comments](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed/comments) tab with:
 
 * Your Minecraft & JAAM version
 * Steps to reproduce
