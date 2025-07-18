@@ -39,6 +39,13 @@
 * replaymod-1.21-2.6.19
 * Terralith_1.21.x_v2.5.8
 * cat_jam-fabric-mc1.21-1.3.1
+* quickleafdecay-mc1.21-0.2.5
+* inventoryhud.fabric.1.21.1-3.4.26
+* Neat-1.21-40-FABRIC
+* NaturesCompass-1.21.1-2.2.7-fabric
+* jei-1.21.1-fabric-19.22.0.315
+* MouseTweaks-forge-mc1.21.6-2.28
+* appleskin-fabric-mc1.21-3.0.6
 
 ## Shaders:
 * BSL_v10.0
