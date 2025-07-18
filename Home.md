@@ -1,5 +1,5 @@
 # **Welcome to the JAAM wiki!**
-Just Another Actions Mix (JAAM) is a Fabric-based modpack for Minecraft 1.21.1 designed to make the game feel alive, with fluid movement, dynamic combat, and immersive animations—all while staying lightweight and optimized. Go [here](https://github.com/micahnw/JAAM/wiki/Installation:) for installation. 
+Just Another Actions Mix (JAAM) is a Fabric-based modpack for Minecraft 1.21.1 designed to make the game feel alive, with fluid movement, dynamic combat, and immersive animations—all while staying lightweight and optimized. Go [here](https://github.com/micahnw/JAAM/wiki/Installation:) for installation, [here](https://github.com/micahnw/JAAM/wiki/Emotecraft-Tutorial) for the Emotecraft tutorial, and [here](https://github.com/micahnw/JAAM/wiki/Contents) for the contents.
 
 ## What is JAAM?
 
