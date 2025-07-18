@@ -1,4 +1,3 @@
-# **Installation:**
 1. Download the newest version of [JAAM](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed/files/all?page=1&pageSize=20)
 2. Click **Install** on that page, or, if you dont have the **Curseforge app** already, get it [here](https://www.curseforge.com/download/app)
 3. When the Curseforge App opens, click Download
