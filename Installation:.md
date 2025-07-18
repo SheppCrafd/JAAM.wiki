@@ -20,8 +20,8 @@
 4. Upload your new skin
 
 ## Play JAAM
-1. Open the Curseforge app
-2. Go to My Modpacks
+1. Open the **Curseforge app**
+2. Go to **My Modpacks**
 3. Go to **JAAM**
 4. Click **Play**
 5. In the Launcher, click **Play**
