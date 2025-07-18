@@ -1,6 +1,6 @@
 ## **[Watch the video here](https://www.youtube.com/watch?v=OX82YpZ8qtA&t=186s)**
 
-Here's a English transcript of it so you can follow along:
+### Here's a English transcript of it so you can follow along:
 
 **0:00**
 What’s up everyone? This is a video for myself because I forget things a lot, and I decided to make it a tutorial. So, let’s start: How to create emotes for the Emotecraft mod.
