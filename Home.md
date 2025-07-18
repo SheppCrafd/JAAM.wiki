@@ -3,7 +3,7 @@ From fluid player movement and detailed animations to immersive combat and respo
 
 ## What is JAAM?
 
-### JAAM is not a cinematic RPG overhaul. It’s Vanilla Minecraft enhanced - removing stiffness and adding motion and character without sacrificing performance.
+### This is not a cinematic overhaul or a hardcore RPG — it's Minecraft with motion, reaction, and energy. If you want your world to feel like it’s moving with you, this pack is built for exactly that.
 
 * Version: Minecraft 1.21.1
 * Modloader: Fabric
