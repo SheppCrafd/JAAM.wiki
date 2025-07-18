@@ -3,7 +3,7 @@ Just Another Actions Mix (JAAM) is a Fabric-based modpack for Minecraft 1.21.1 d
 
 ## What is JAAM?
 
-### JAAM is not a cinematic RPG overhaul. It’s Minecraft enhanced—removing stiffness and adding motion and energy without sacrificing performance.
+### JAAM is not a cinematic RPG overhaul. It’s Vanilla Minecraft enhanced - removing stiffness and adding motion and character without sacrificing performance.
 
 * Version: Minecraft 1.21.1
 * Modloader: Fabric
