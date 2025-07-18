@@ -41,4 +41,4 @@
 18. Go to **Player Skin Settings**
 19. **Toggle Allow Skin Transparency** to **All Skins**
 20. Click **Back** or **Done** until you are back in your world.
-21. **Congratulations!** You can now play JAAM! Try looking up and down in 3rd person and exploring the shader settings, and taking a look at the mobs. There are a bunch of easter eggs, so have fun finding them!
+21. **Congratulations!** You can now play **JAAM**! Try looking up and down in 3rd person and exploring the shader settings, and taking a look at the mobs. There are a bunch of easter eggs, so have fun finding them!
