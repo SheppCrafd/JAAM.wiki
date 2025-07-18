@@ -33,11 +33,11 @@
 11. In your world, Click [Esc]
 12. Go to **Options**
 13. Go to R**esource Packs**
-14.  Click **>** on **FreshAnimations_v1.9.2.zip**, **-1.21.2 Fresh Moves v3.1(...)**, **Polymer Resources**, **resource_pack.zip**, S**easonal Lush Caves**, **Fabric Mods**, **Aether 1.2.5 Textures**, and **Deafault**.
+14.  Click **>** on **FreshAnimations_v1.9.2.zip**, **-1.21.2 Fresh Moves v3.1(...)**, **Polymer Resources**, **resource_pack.zip**, **Seasonal Lush Caves**, **Fabric Mods**, **Aether 1.2.5 Textures**, and **Deafault**.
 15. **IMPORTANT: MAKE SURE THEY ARE IN THAT ORDER!**
 16. Click the Creeper face.
 17. Go to **Textures**
-18. Go to P**layer Skin Settings**
+18. Go to **Player Skin Settings**
 19. **Toggle Allow Skin Transparency** to **All Skins**
 20. Click **Back** or **Done** until you are back in your world.
 21. Congratulations! You can now play JAAM! Take a look at the mobs and your skin! Try looking up and down in 3rd person and exploring the shader settings.
