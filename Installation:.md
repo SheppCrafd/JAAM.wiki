@@ -30,9 +30,9 @@
 8. Click **Create**
 9. Enter your world settings. **IMPORTANT: DON'T ADD A SEED!**
 10. Click **Play**
-11. In your world, Click [Esc]
+11. In your world, Click **[Esc]**
 12. Go to **Options**
-13. Go to R**esource Packs**
+13. Go to **Resource Packs**
 14.  Click **>** on **FreshAnimations_v1.9.2.zip**, **-1.21.2 Fresh Moves v3.1(...)**, **Polymer Resources**, **resource_pack.zip**, **Seasonal Lush Caves**, **Fabric Mods**, **Aether 1.2.5 Textures**, and **Deafault**.
 15. **IMPORTANT: MAKE SURE THEY ARE IN THAT ORDER!**
 16. Click the Creeper face.
