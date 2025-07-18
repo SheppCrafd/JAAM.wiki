@@ -12,11 +12,11 @@ Just Another Actions Mix (JAAM) is a Fabric-based modpack for Minecraft 1.21.1 d
 
 ## Core Features
 
-* Enhanced Movement: Dash, roll, crawl, and climb with realistic animation.
-* Immersive Combat: Weapon swings, attack feedback, and dodge mechanics.
-* Animated Mobs: Lifelike behavior and motion (Fresh Animations ready).
-* Customizable Experience: Works great with resource packs and shaders.
-* Performance-Optimized: Runs well on most setups, Fabric loader for speed.
+* Enhanced movement mechanics for a more agile player experience
+* Smooth combat systems with impactful feedback and variety
+* Mobs with improved behavior and lifelike animations
+* A lightweight, optimized Fabric-based setup for fast load times and performance
+* Configs and visuals carefully tuned to support immersion and flow
 
 ## Found a Bug?
 
