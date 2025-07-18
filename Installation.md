@@ -2,7 +2,7 @@
 1. Download the newest version of [JAAM](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed/files/all?page=1&pageSize=20)
 2. Click **Install** on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed), or, if you dont have the **Curseforge app** already, get it [here](https://www.curseforge.com/download/app)
 3. When the **Curseforge App** opens, click **Download**
-4. Come back here
+4. Come back **here**
 
 ## 2. Change your skin
 1. On the right side of [Fresh Moves Wiki](https://github.com/IthanMendoza/Fresh-Moves/wiki) **click** your eye type
@@ -41,4 +41,4 @@
 18. Go to **Player Skin Settings**
 19. **Toggle Allow Skin Transparency** to **All Skins**
 20. Click **Back** or **Done** until you are back in your world.
-21. Congratulations! You can now play JAAM! Take a look at the mobs and your skin! Try looking up and down in 3rd person and exploring the shader settings.
+21. **Congratulations!** You can now play JAAM! Take a look at the mobs and your skin! Try looking up and down in 3rd person and exploring the shader settings.
