@@ -1,10 +1,10 @@
-## Download JAAM
+## 1. Download JAAM
 1. Download the newest version of [JAAM](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed/files/all?page=1&pageSize=20)
 2. Click **Install** on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed), or, if you dont have the **Curseforge app** already, get it [here](https://www.curseforge.com/download/app)
 3. When the **Curseforge App** opens, click **Download**
 4. Come back here
 
-## Change your skin
+## 2. Change your skin
 1. On the right side of [Fresh Moves Wiki](https://github.com/IthanMendoza/Fresh-Moves/wiki) click your eye type
 2. Remember where to put your 2nd pair of eyes
 3. Open [Blockbench](https://web.blockbench.net/)
@@ -14,13 +14,13 @@
 7. Edit your skin and add the 2nd pair of eyes
 8. Save your skin
 
-## Upload your skin to Minecraft using the **Minecraft Launcher**
+## 3. Upload your skin to Minecraft using the **Minecraft Launcher**
 1. Open the **Launcher**
 2. Go to **Skins**
 3. Click **Edit Skin** on your current one
 4. Upload your new skin
 
-## Play JAAM
+## 4. Play JAAM
 1. Open the **Curseforge app**
 2. Go to **My Modpacks**
 3. Go to **JAAM**
