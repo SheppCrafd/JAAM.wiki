@@ -1,4 +1,4 @@
-## **[Watch the video](https://www.youtube.com/watch?v=OX82YpZ8qtA&t=186s)**
+## **[Watch the video here](https://www.youtube.com/watch?v=OX82YpZ8qtA&t=186s)**
 
 Here's a English transcript of it so you can follow along:
 
