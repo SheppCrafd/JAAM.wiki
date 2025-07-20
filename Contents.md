@@ -41,7 +41,6 @@
 * cat_jam-fabric-mc1.21-1.3.1
 * LeavesBeGone-v21.1.0-1.21.1-fabric
 * inventoryhud.fabric.1.21.1-3.4.26
-* Neat-1.21-40-FABRIC
 * NaturesCompass-1.21.1-2.2.7-fabric
 * jei-1.21.1-fabric-19.22.0.315
 * appleskin-fabric-mc1.21-3.0.6
