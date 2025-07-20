@@ -46,6 +46,7 @@
 * jei-1.21.1-fabric-19.22.0.315
 * appleskin-fabric-mc1.21-3.0.6
 * dwdsb-1.6.2
+* PuzzlesLib-v21.1.36-1.21.1-Fabric
 
 ## Shaders:
 * BSL_v10.0
