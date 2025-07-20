@@ -45,6 +45,7 @@
 * NaturesCompass-1.21.1-2.2.7-fabric
 * jei-1.21.1-fabric-19.22.0.315
 * appleskin-fabric-mc1.21-3.0.6
+* dwdsb-1.6.2
 
 ## Shaders:
 * BSL_v10.0
