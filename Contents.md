@@ -44,7 +44,6 @@
 * Neat-1.21-40-FABRIC
 * NaturesCompass-1.21.1-2.2.7-fabric
 * jei-1.21.1-fabric-19.22.0.315
-* MouseTweaks-forge-mc1.21.6-2.28
 * appleskin-fabric-mc1.21-3.0.6
 
 ## Shaders:
