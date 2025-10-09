@@ -1,5 +1,6 @@
 ## Mods:
 * aether-1.21.1-1.5.8-fabric
+* animations n' stuff 1.0.0.
 * cloth-config-15.0.140-fabric
 * emotecraft-for-MC1.21.1-2.4.10-fabric
 * fabric-api-0.116.4+1.21.1
@@ -46,6 +47,7 @@
 * appleskin-fabric-mc1.21-3.0.6
 * dwdsb-1.6.2
 * PuzzlesLib-v21.1.36-1.21.1-Fabric
+* immersive-portals-6.0.6-mc1.21.1-fabric
 
 ## Shaders:
 * BSL_v10.0
