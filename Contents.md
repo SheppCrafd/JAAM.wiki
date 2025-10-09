@@ -39,7 +39,6 @@
 * placeholder-api-2.4.2+1.21
 * replaymod-1.21-2.6.19
 * Terralith_1.21.x_v2.5.8
-* cat_jam-fabric-mc1.21-1.3.1
 * LeavesBeGone-v21.1.0-1.21.1-fabric
 * inventoryhud.fabric.1.21.1-3.4.26
 * NaturesCompass-1.21.1-2.2.7-fabric
