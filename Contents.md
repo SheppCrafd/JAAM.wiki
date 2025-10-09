@@ -1,4 +1,4 @@
-## Mods:
+## Mods: (Most recent version)
 * aether-1.21.1-1.5.8-fabric
 * animations n' stuff 1.0.0.
 * cloth-config-15.0.140-fabric
