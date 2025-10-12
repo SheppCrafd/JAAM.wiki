@@ -22,7 +22,7 @@
 
 ### Please report issues on the [Comments](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed/comments) tab with:
 
-* Your Minecraft & JAAM version
+* Your JAAM version
 * Steps to reproduce
 * Crash logs (if applicable)
 
