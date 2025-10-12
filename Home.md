@@ -1,5 +1,5 @@
 # **Welcome to the JAAM wiki!**
-## From fluid player movement and detailed animations to immersive combat and responsive environments, Just Another Action Mix (JAAM) transforms the game into a dynamic experience. The goal is simple: remove the stiffness, amplify the energy, and create a world that feels reactive, engaging, and full of motion. Go [here](https://github.com/sheppcrafd/JAAM/wiki/Installation:) for installation, [here](https://github.com/sheppcrafd/JAAM/wiki/Emotecraft-Tutorial) for the Emotecraft tutorial, [here](https://github.com/sheppcrafd/JAAM/wiki/Contents) for the contents, and [here](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1) to go back to the Curseforge page.
+## From fluid player movement and detailed animations to immersive combat and responsive environments, Just Another Action Mix (JAAM) transforms the game into a dynamic experience. The goal is simple: remove the stiffness, amplify the energy, and create a world that feels reactive, engaging, and full of motion. Go [here](https://github.com/sheppcrafd/JAAM/wiki/Installation:) for installation, [here](https://github.com/sheppcrafd/JAAM/wiki/Emotecraft-Tutorial) for the Emotecraft tutorial, [here](https://github.com/sheppcrafd/JAAM/wiki/Contents) for the contents, and [here](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1) to go back to the Curseforge page.
 
 ## What is JAAM?
 
@@ -20,7 +20,7 @@
 
 ## Found a Bug?
 
-### Please report issues on the [Comments](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1/comments) tab with:
+### Please report issues on the [Comments](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1/comments) tab with:
 
 * Your JAAM version
 * Steps to reproduce
