@@ -28,4 +28,4 @@
 
 ## Screenshots & Showcase
 
-Check out the [Gallery](https://www.curseforge.com/minecraft/modpacks/just-another-actions-mix-mc-j-1-21-1-wow-you-look-here-i-am-impressed/gallery) for in-game screenshots!
+Check out the [Gallery](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1/gallery) for in-game screenshots!
