@@ -1,4 +1,4 @@
-## Mods: (Most recent version)
+## Mods: (Most recent version, version may still be being processed by Curseforge)
 * aether-1.21.1-1.5.8-fabric
 * animations n' stuff 1.0.0.
 * cloth-config-15.0.140-fabric
@@ -47,6 +47,7 @@
 * dwdsb-1.6.2
 * PuzzlesLib-v21.1.36-1.21.1-Fabric
 * immersive-portals-6.0.6-mc1.21.1-fabric
+* Essential_1-3-9-2_fabric_1-21-1
 
 ## Shaders:
 * BSL_v10.0
