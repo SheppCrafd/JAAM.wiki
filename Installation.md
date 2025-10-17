@@ -1,6 +1,6 @@
 ## 1. Download JAAM
 1. Download the newest version of [JAAM](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1/files/all?page=1&pageSize=20)
-2. Click **Install** on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1), or, if you dont have the **Curseforge app** already, get it [here](https://www.curseforge.com/download/app)
+2. Click **Install** on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1), or, if you don't have the **Curseforge app** already, get it [here](https://www.curseforge.com/download/app)
 3. When the **Curseforge App** opens, click **Download**
 4. Come back **here**
 5. Remember, as soon as you test it out leave me a comment on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1)!
