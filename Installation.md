@@ -3,6 +3,7 @@
 2. Click **Install** on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1), or, if you dont have the **Curseforge app** already, get it [here](https://www.curseforge.com/download/app)
 3. When the **Curseforge App** opens, click **Download**
 4. Come back **here**
+5. Remember, as soon as you test it out leave me a comment on [the Curseforge page](https://www.curseforge.com/minecraft/modpacks/just-another-ambiance-modpack-mc-j-1-21-1)!
 
 ## 2. Change your skin
 1. On the right side of [Fresh Moves Wiki](https://github.com/IthanMendoza/Fresh-Moves/wiki) **click** your eye type
