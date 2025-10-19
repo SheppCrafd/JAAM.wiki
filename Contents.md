@@ -1,4 +1,4 @@
-## Mods: (Most recent version, version may still be being processed by Curseforge
+## Mods: (Most recent version, version may still be being processed by Curseforge)
 
 * accessories-fabric-1.10-beta.52+1.21.1.jar
 * aether-1.21.1-1.5.11-fabric.jar
@@ -103,9 +103,9 @@
 * Nostalgia_v5.1.zip
 
 ## Resource Packs:
--1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip
-Better+Lanterns+v1.2(mc-1.21).zip
-FA+All_Extensions-v1.6.zip
-FreshAnimations_v1.10.1.zip
-Redstone Tweaks 2.4.5.zip
-resource_pack.zip
+* -1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip
+* Better+Lanterns+v1.2(mc-1.21).zip
+* FA+All_Extensions-v1.6.zip
+* FreshAnimations_v1.10.1.zip
+* Redstone Tweaks 2.4.5.zip
+* resource_pack.zip
