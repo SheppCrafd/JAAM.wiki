@@ -186,7 +186,7 @@ MakeUp-UltraFast-9.3e
 
 ## Resource Packs:
 
--1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip
+-1.21.2 Fresh Moves v3.1 (With Animated Eyes)
 
 FreshAnimations_v1.10.1
 
