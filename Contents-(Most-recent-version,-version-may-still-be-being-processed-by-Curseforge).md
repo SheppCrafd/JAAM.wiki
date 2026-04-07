@@ -1,4 +1,4 @@
-## Mods: (Most recent version, version may still be being processed by Curseforge)
+## Mods: 
 
 * https://www.curseforge.com/minecraft/mc-mods/leaves-be-gone
 * https://www.curseforge.com/minecraft/mc-mods/kiwi-fabric
