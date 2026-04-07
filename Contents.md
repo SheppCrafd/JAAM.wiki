@@ -1,100 +1,100 @@
 ## Mods: (Most recent version, version may still be being processed by Curseforge)
 
-https://www.curseforge.com/minecraft/mc-mods/leaves-be-gone
-https://www.curseforge.com/minecraft/mc-mods/kiwi-fabric
-https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks
-https://www.curseforge.com/minecraft/mc-mods/sodium-options-api
-https://www.curseforge.com/minecraft/mc-mods/indium
-https://www.curseforge.com/minecraft/mc-mods/modernfix
-https://www.curseforge.com/minecraft/mc-mods/glitchcore
-https://www.curseforge.com/minecraft/mc-mods/txnilib
-https://www.curseforge.com/minecraft/mc-mods/libipn
-https://www.curseforge.com/minecraft/mc-mods/coroutil
-https://www.curseforge.com/minecraft/mc-mods/morecosmetics
-https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights
-https://www.curseforge.com/minecraft/mc-mods/falling-leaves-fabric
-https://www.curseforge.com/minecraft/mc-mods/mru
-https://www.curseforge.com/minecraft/mc-mods/lithium
-https://www.curseforge.com/minecraft/mc-mods/text-placeholder-api
-https://www.curseforge.com/minecraft/mc-mods/first-person-model
-https://www.curseforge.com/minecraft/mc-mods/jamlib
-https://www.curseforge.com/minecraft/mc-mods/what-are-they-up-to
-https://www.curseforge.com/minecraft/mc-mods/inventory-essentials
-https://www.curseforge.com/minecraft/mc-mods/essential-mod
-https://www.curseforge.com/minecraft/mc-mods/selene
-https://www.curseforge.com/minecraft/mc-mods/camera-utils
-https://www.curseforge.com/minecraft/mc-mods/carpet
-https://www.curseforge.com/minecraft/mc-mods/fabric-api
-https://www.curseforge.com/minecraft/mc-mods/puzzles-lib
-https://www.curseforge.com/minecraft/mc-mods/chat-heads
-https://www.curseforge.com/minecraft/mc-mods/dynamic-fps
-https://www.curseforge.com/minecraft/mc-mods/immersive-armor-hud
-https://www.curseforge.com/minecraft/mc-mods/controlling
-https://www.curseforge.com/minecraft/mc-mods/replay-mod-fabric-and-forge
-https://www.curseforge.com/minecraft/mc-mods/entityculling
-https://www.curseforge.com/minecraft/mc-mods/quick-skin
-https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port
-https://www.curseforge.com/minecraft/mc-mods/cupboard
-https://www.curseforge.com/minecraft/mc-mods/searchables
-https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next
-https://www.curseforge.com/minecraft/mc-mods/corgilib
-https://www.curseforge.com/minecraft/mc-mods/passable-foliage-fabric
-https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric
-https://www.curseforge.com/minecraft/mc-mods/flow
-https://www.curseforge.com/minecraft/mc-mods/geckolib
-https://www.curseforge.com/minecraft/mc-mods/smooth-gui
-https://www.curseforge.com/minecraft/mc-mods/visuality
-https://www.curseforge.com/minecraft/mc-mods/not-enough-animations
-https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered
-https://www.curseforge.com/minecraft/mc-mods/distant-horizons
-https://www.curseforge.com/minecraft/mc-mods/carry-on
-https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus
-https://www.curseforge.com/minecraft/mc-mods/spawn-animations-mod
-https://www.curseforge.com/minecraft/mc-mods/immediatelyfast
-https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling
-https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map
-https://www.curseforge.com/minecraft/mc-mods/resourceful-lib
-https://www.curseforge.com/minecraft/mc-mods/owo-lib
-https://www.curseforge.com/minecraft/mc-mods/clumps
-https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d
-https://www.curseforge.com/minecraft/mc-mods/armor-3d
-https://www.curseforge.com/minecraft/mc-mods/chunks-fade-in
-https://www.curseforge.com/minecraft/mc-mods/sodium
-https://www.curseforge.com/minecraft/mc-mods/chatanimation
-https://www.curseforge.com/minecraft/mc-mods/jei
-https://www.curseforge.com/minecraft/mc-mods/irisshaders
-https://www.curseforge.com/minecraft/mc-mods/inventory-control-tweaks
-https://www.curseforge.com/minecraft/mc-mods/balm-fabric
-https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks
-https://www.curseforge.com/minecraft/mc-mods/playeranimator
-https://www.curseforge.com/minecraft/mc-mods/elytra-physics
-https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric
-https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin
-https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings
-https://www.curseforge.com/minecraft/mc-mods/cloth-config
-https://www.curseforge.com/minecraft/mc-mods/entity-model-features
-https://www.curseforge.com/minecraft/mc-mods/appleskin
-https://www.curseforge.com/minecraft/mc-mods/explosive-enhancement
-https://www.curseforge.com/minecraft/mc-mods/polymorph
-https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options
-https://www.curseforge.com/minecraft/mc-mods/my-totem-doll
-https://www.curseforge.com/minecraft/mc-mods/architectury-api
-https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge
-https://www.curseforge.com/minecraft/mc-mods/polymer
-https://www.curseforge.com/minecraft/mc-mods/modmenu
+* https://www.curseforge.com/minecraft/mc-mods/leaves-be-gone
+* https://www.curseforge.com/minecraft/mc-mods/kiwi-fabric
+* https://www.curseforge.com/minecraft/mc-mods/crafting-tweaks
+* https://www.curseforge.com/minecraft/mc-mods/sodium-options-api
+* https://www.curseforge.com/minecraft/mc-mods/indium
+* https://www.curseforge.com/minecraft/mc-mods/modernfix
+* https://www.curseforge.com/minecraft/mc-mods/glitchcore
+* https://www.curseforge.com/minecraft/mc-mods/txnilib
+* https://www.curseforge.com/minecraft/mc-mods/libipn
+* https://www.curseforge.com/minecraft/mc-mods/coroutil
+* https://www.curseforge.com/minecraft/mc-mods/morecosmetics
+* https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights
+* https://www.curseforge.com/minecraft/mc-mods/falling-leaves-fabric
+* https://www.curseforge.com/minecraft/mc-mods/mru
+* https://www.curseforge.com/minecraft/mc-mods/lithium
+* https://www.curseforge.com/minecraft/mc-mods/text-placeholder-api
+* https://www.curseforge.com/minecraft/mc-mods/first-person-model
+* https://www.curseforge.com/minecraft/mc-mods/jamlib
+* https://www.curseforge.com/minecraft/mc-mods/what-are-they-up-to
+* https://www.curseforge.com/minecraft/mc-mods/inventory-essentials
+* https://www.curseforge.com/minecraft/mc-mods/essential-mod
+* https://www.curseforge.com/minecraft/mc-mods/selene
+* https://www.curseforge.com/minecraft/mc-mods/camera-utils
+* https://www.curseforge.com/minecraft/mc-mods/carpet
+* https://www.curseforge.com/minecraft/mc-mods/fabric-api
+* https://www.curseforge.com/minecraft/mc-mods/puzzles-lib
+* https://www.curseforge.com/minecraft/mc-mods/chat-heads
+* https://www.curseforge.com/minecraft/mc-mods/dynamic-fps
+* https://www.curseforge.com/minecraft/mc-mods/immersive-armor-hud
+* https://www.curseforge.com/minecraft/mc-mods/controlling
+* https://www.curseforge.com/minecraft/mc-mods/replay-mod-fabric-and-forge
+* https://www.curseforge.com/minecraft/mc-mods/entityculling
+* https://www.curseforge.com/minecraft/mc-mods/quick-skin
+* https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port
+* https://www.curseforge.com/minecraft/mc-mods/cupboard
+* https://www.curseforge.com/minecraft/mc-mods/searchables
+* https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next
+* https://www.curseforge.com/minecraft/mc-mods/corgilib
+* https://www.curseforge.com/minecraft/mc-mods/passable-foliage-fabric
+* https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric
+* https://www.curseforge.com/minecraft/mc-mods/flow
+* https://www.curseforge.com/minecraft/mc-mods/geckolib
+* https://www.curseforge.com/minecraft/mc-mods/smooth-gui
+* https://www.curseforge.com/minecraft/mc-mods/visuality
+* https://www.curseforge.com/minecraft/mc-mods/not-enough-animations
+* https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered
+* https://www.curseforge.com/minecraft/mc-mods/distant-horizons
+* https://www.curseforge.com/minecraft/mc-mods/carry-on
+* https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus
+* https://www.curseforge.com/minecraft/mc-mods/spawn-animations-mod
+* https://www.curseforge.com/minecraft/mc-mods/immediatelyfast
+* https://www.curseforge.com/minecraft/mc-mods/sodium-leaf-culling
+* https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map
+* https://www.curseforge.com/minecraft/mc-mods/resourceful-lib
+* https://www.curseforge.com/minecraft/mc-mods/owo-lib
+* https://www.curseforge.com/minecraft/mc-mods/clumps
+* https://www.curseforge.com/minecraft/mc-mods/skin-layers-3d
+* https://www.curseforge.com/minecraft/mc-mods/armor-3d
+* https://www.curseforge.com/minecraft/mc-mods/chunks-fade-in
+* https://www.curseforge.com/minecraft/mc-mods/sodium
+* https://www.curseforge.com/minecraft/mc-mods/chatanimation
+* https://www.curseforge.com/minecraft/mc-mods/jei
+* https://www.curseforge.com/minecraft/mc-mods/irisshaders
+* https://www.curseforge.com/minecraft/mc-mods/inventory-control-tweaks
+* https://www.curseforge.com/minecraft/mc-mods/balm-fabric
+* https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks
+* https://www.curseforge.com/minecraft/mc-mods/playeranimator
+* https://www.curseforge.com/minecraft/mc-mods/elytra-physics
+* https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric
+* https://www.curseforge.com/minecraft/mc-mods/fabric-language-kotlin
+* https://www.curseforge.com/minecraft/mc-mods/dynamic-surroundings
+* https://www.curseforge.com/minecraft/mc-mods/cloth-config
+* https://www.curseforge.com/minecraft/mc-mods/entity-model-features
+* https://www.curseforge.com/minecraft/mc-mods/appleskin
+* https://www.curseforge.com/minecraft/mc-mods/explosive-enhancement
+* https://www.curseforge.com/minecraft/mc-mods/polymorph
+* https://www.curseforge.com/minecraft/mc-mods/reeses-sodium-options
+* https://www.curseforge.com/minecraft/mc-mods/my-totem-doll
+* https://www.curseforge.com/minecraft/mc-mods/architectury-api
+* https://www.curseforge.com/minecraft/mc-mods/inventory-hud-forge
+* https://www.curseforge.com/minecraft/mc-mods/polymer
+* https://www.curseforge.com/minecraft/mc-mods/modmenu
 
 ## Shaders:
 
-https://www.curseforge.com/minecraft/shaders/nostalgia-shader
-https://www.curseforge.com/minecraft/shaders/bsl-shaders
-https://www.curseforge.com/minecraft/shaders/makeup-ultra-fast-shader
-https://www.curseforge.com/minecraft/shaders/complementary-reimagined
-https://www.curseforge.com/minecraft/shaders/complementary-unbound
+* https://www.curseforge.com/minecraft/shaders/nostalgia-shader
+* https://www.curseforge.com/minecraft/shaders/bsl-shaders
+* https://www.curseforge.com/minecraft/shaders/makeup-ultra-fast-shader
+* https://www.curseforge.com/minecraft/shaders/complementary-reimagined
+* https://www.curseforge.com/minecraft/shaders/complementary-unbound
 
 ## Resource Packs:
 
-https://www.curseforge.com/minecraft/texture-packs/fresh-animations
-https://www.curseforge.com/minecraft/texture-packs/fresh-moves
-https://www.curseforge.com/minecraft/texture-packs/cubic-sun-moon
-https://www.curseforge.com/minecraft/texture-packs/redstone-tweaks
-https://modrinth.com/resourcepack/mb3d-items-pack
+* https://www.curseforge.com/minecraft/texture-packs/fresh-animations
+* https://www.curseforge.com/minecraft/texture-packs/fresh-moves
+* https://www.curseforge.com/minecraft/texture-packs/cubic-sun-moon
+* https://www.curseforge.com/minecraft/texture-packs/redstone-tweaks
+* https://modrinth.com/resourcepack/mb3d-items-pack
