@@ -30,7 +30,7 @@
 6. In **Minecraft**, select your language and click **Next**
 7. Go to **Singleplayer**
 8. Click **Create**
-9. **Enter** your world settings. **IMPORTANT: DON'T ADD A SEED!**
+9. **Enter** your world settings. **IMPORTANT FOR VERSIONS WITH TERRALITH: DON'T ADD A SEED!**
 10. Click **Play**
 11. In your world, Click **[Esc]**
 12. Go to **Options**
